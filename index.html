@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop-Cars</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="screen">
+        <div class="container">
+            <div class="side-nav">
+                <div class="logo">
+                    <img src="./Assets/cars-logo.png" alt="">
+                    <h1>C<span>a</span>rs</h1>
+                </div>
+                <div class="side-links">
+                    <a href="">
+                      <i class="fa-solid fa-boxes-stacked"></i>
+                        dashboard</a>
+                    <a href="">
+                        <i class="fa-regular fa-circle-user fa-lg"></i>
+                        assets</a>
+                    <a href="">
+                        <i class="fa-solid fa-car"></i>
+                        bookings</a>
+                    <a href="">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        sell cars</a>
+                    <a href="">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        buy cars</a>
+                    <a href="">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                        services</a>
+                    <a href="">
+                        <i class="fa-solid fa-calendar-days"></i>
+                        calender</a>
+                    <a href="" id="down-links">
+                        <i class="fa-solid fa-gear"></i>
+                        settings</a>
+                    <a href="">
+                        <i class="fa-solid fa-right-from-bracket"></i>
+                        log out</a>
+                </div>
+            </div>
+            <div class="content-section">
+                <nav>
+                    <div class="input-div">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" placeholder="Search or type">
+                    </div>
+
+                    <div class="bell-icon">
+                        <i class="fa-regular fa-bell"></i>
+                        <div class="profile-pic"></div>
+                    </div>
+                </nav>
+                <div class="dashboard">
+                    <div class="dashboard-nav">
+                        <div class="greeting-div">
+                            <h1>Welcome back, Max</h1>
+                            <p>Here's what's happening with your store today.</p>
+                        </div>
+
+                        <div class="drop-list">
+                            <label for="timeline">Show stats:</label>
+                            <select name="timeline" id="timeline">
+                                <option value="Yearly" selected>Yearly</option>
+                                <option value="Monthly">Monthly</option>
+                                <option value="Weekly">Weekly</option>
+                                <option value="Day">Day</option>
+                            </select>
+                        </div>
+
+                    </div>
+                    <div class="car-section">
+                        <div class="display-car">
+                            <div class="back-box"></div>
+                            <div class="display-car-box">
+                                <h1>2024 mercedes Benz</h1>
+                                <div class="load-time">
+                                    <h4> 1300 mc</h4>
+                                    <p>Load Time</p>
+                                </div>
+                                <img src="./Assets/may-removebg-preview.png" alt="">
+                            </div>
+                        </div>
+                        <div class="car-specifications">
+                            <div class="back">
+                                <div class="range">
+                                    <h4>Range <span>25%</span></h4>
+                                    <p>market average is $16,224</p>
+                                    <img src="./Assets/bar-red.png" alt="">
+                                </div>
+                                <div class="image"><img src="./Assets/back.png" alt=""></div>
+
+                            </div>
+                            <div class="rear">
+                                <div class="range">
+                                    <h4>Range <span>25%</span></h4>
+                                    <p>market average is $16,224</p>
+                                    <img src="./Assets/bar-blue.png" alt="">
+                                </div>
+                                <div class="image"> <img src="./Assets/rear.png" alt=""></div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trending-cars-section">
+                        <div class="trending-cars-nav">
+                            <h1>Trending Cars</h1>
+                            <div class="drop-lists">
+                                <div class="generation">
+                                    <select name="generation" id="generation">
+                                        <option value="Yearly" selected>New</option>
+                                        <option value="Monthly">Old</option>
+                                        <option value="Weekly">Second hand</option>
+                                    </select>
+                                </div>
+                                <div class="company">
+                                    <select name="company" id="company">
+                                        <option value="Yearly">Toyota</option>
+                                        <option value="Monthly">BMW</option>
+                                        <option value="Weekly" selected>Porshe</option>
+                                        <option value="Day">mercedes</option>
+                                        <option value="Day">Range Rover</option>
+                                        <option value="Day">Bentley</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="more-cars">
+                            <div id="car" class="car-1">
+                                <div class="car-name">
+                                    <h4>Porshe 718 Cayman S</h4>
+                                    <p>Coupe</p>
+                                </div>
+                                <div class="image-2">
+                                    <img src="./Assets/718-cayman-removebg-preview.png" alt="">
+                                </div>
+                                <div class="foot">
+                                    <div class="specs">
+                                        <div class="seater">
+                                            <i class="fa-regular fa-user"></i>
+                                            <p>2</p>
+                                        </div>
+                                        <div class="type">
+                                            <i class="fa-solid fa-repeat"></i>
+                                            <p>Manual</p>
+                                        </div>
+                                    </div>
+                                    <div class="price">$750<span>/d</span></div>
+                                </div>
+                            </div>
+                            <div id="car" class="car-2">
+                                <div class="car-name">
+                                    <h4>Porshe 911 Boxster</h4>
+                                    <p>Coupe</p>
+                                </div>
+                                <div class="image-2">
+                                    <img src="./Assets/boxter-removebg-preview.png" alt="">
+                                </div>
+                                <div class="foot">
+                                    <div class="specs">
+                                        <div class="seater">
+                                            <i class="fa-regular fa-user"></i>
+                                            <p>2</p>
+                                        </div>
+                                        <div class="type">
+                                            <i class="fa-solid fa-repeat"></i>
+                                            <p>Automatic</p>
+                                        </div>
+                                    </div>
+                                    <div class="price">$1200<span>/d</span></div>
+                                </div>
+                            </div>
+                            <div id="car" class="car-3">
+                                <div class="car-name">
+                                    <h4>Porshe GT3 RS</h4>
+                                    <p>Roadster</p>
+                                </div>
+                                <div class="image-2">
+                                    <img src="./Assets/gt3-removebg-preview.png" alt="">
+                                </div>
+                                <div class="foot">
+                                    <div class="specs">
+                                        <div class="seater">
+                                            <i class="fa-regular fa-user"></i>
+                                            <p>2</p>
+                                        </div>
+                                        <div class="type">
+                                            <i class="fa-solid fa-repeat"></i>
+                                            <p>Sports</p>
+                                        </div>
+                                    </div>
+                                    <div class="price">$2400<span>/d</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+    <script src="https://kit.fontawesome.com/87738ab4eb.js" crossorigin="anonymous"></script>
+</body>
+
+</html>
